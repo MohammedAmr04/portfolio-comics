@@ -2,7 +2,7 @@
 
 ## Status
 
-Requested section; factual content pending.
+The supplied CV provides verified resume facts and is available as a download. The approved character sheet is used as a visual companion.
 
 ## Proposal
 
@@ -10,5 +10,5 @@ Pair a character-card presentation with a conventional, exportable resume view. 
 
 ## Pending
 
-Name/title, summary, experience, education, skills, dates, links, downloadable file, and approved character-card fields.
+Whether to add a separate character-card layout and which extra character-card fields to show beyond the resume facts.
 

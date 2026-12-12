@@ -2,7 +2,7 @@
 
 ## Status
 
-Approved personality direction; factual profile content pending.
+Approved personality direction; profile facts now drawn from the supplied CV.
 
 ## Brand personality
 
@@ -39,5 +39,5 @@ Use direct, warm, observant language. Let the writing feel human and lightly pla
 
 ## Pending inputs
 
-Short bio, preferred title, current role, location wording, proof points, tone preferences, and approved social links.
+Longer personal stories and final tone preferences. Current role, location, proof points, and social links are available in the supplied CV.
 

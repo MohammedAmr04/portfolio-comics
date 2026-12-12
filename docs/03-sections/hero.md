@@ -17,11 +17,11 @@ Introduce Mohammed Amr, establish the Curious Multiverse premise, and provide an
 - Graffiti, halftone, and paper textures.
 - Exact tagline: `Curious soul who loves trying weird and new things.`
 
-## Proposal
+## First build direction
 
-Use a strong central composition with one clear primary action and a visible alternative route for recruiters who want to browse work directly.
+Treat the Hero like the cover splash of Earth-404: Bangers display type, a comic speech balloon for the tagline, issue and Cairo labels, halftone print texture, and a generated standalone character portrait based on the supplied character sheet. Keep the full sheet in the About section. Keep one clear route into the projects and a quieter CV link for recruiters.
 
 ## Pending
 
-Final name treatment, CTA labels, supporting copy, character asset, and responsive composition.
+Responsive composition and final visual tuning after review.
 

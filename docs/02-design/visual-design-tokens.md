@@ -24,7 +24,7 @@ These are implementation placeholders, not approved final values.
 
 ## Typography
 
-Bold, expressive typography is approved as a direction. Typeface names, scale, line-height, and fallback stack are pending.
+Bold, expressive comic typography is approved as a direction. The first build uses Bangers for display headings and Geist for readable body copy. This is an implementation choice for review, not a final type lock.
 
 ## Rules
 

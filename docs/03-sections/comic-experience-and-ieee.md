@@ -2,7 +2,7 @@
 
 ## Status
 
-Requested section; all factual content pending.
+IEEE volunteering facts and professional chronology are available from the supplied CV.
 
 ## Proposed purpose
 
@@ -16,5 +16,5 @@ Give relevant experience a memorable visual frame without weakening the credibil
 
 ## Pending
 
-What “comic experience” refers to, the IEEE activity or relationship, dates, roles, outcomes, assets, and approved wording.
+Personal anecdotes and additional story assets for the comic treatment. The first build uses the verified EvyX, Buguard, and IEEE entries from the CV.
 
