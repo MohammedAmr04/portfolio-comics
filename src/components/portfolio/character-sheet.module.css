@@ -1,0 +1,4 @@
+.figure { margin:2.2rem 0 0; border:1px solid var(--ink); background:#f4ead9; box-shadow:7px 7px 0 var(--ink); }
+.figure img { display:block; width:100%; height:auto; }
+.caption { display:flex; justify-content:space-between; gap:1rem; padding:.72rem .85rem; border-bottom:1px solid var(--ink); color:var(--ink-soft); font-size:.56rem; font-weight:850; letter-spacing:.12em; }
+@media(max-width:520px) { .figure { margin-top:1.4rem; box-shadow:4px 4px 0 var(--ink); }.caption { font-size:.48rem; letter-spacing:.07em; } }

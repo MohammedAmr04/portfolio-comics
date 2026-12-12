@@ -1,0 +1,97 @@
+.webMap {
+  position: fixed;
+  z-index: 40;
+  top: 6.1rem;
+  right: 1.1rem;
+  width: 158px;
+  height: 158px;
+  pointer-events: none;
+}
+
+.threads { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.threads path { stroke: var(--ink); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.threads path:last-child { stroke: rgba(25,24,22,.72); stroke-width: 1; }
+
+.hub {
+  position: absolute;
+  right: -.2rem;
+  bottom: -.2rem;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--signal-red);
+  box-shadow: 2px 2px 0 var(--paper);
+  color: white;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  transform: rotate(9deg);
+}
+
+.node {
+  position: absolute;
+  display: flex;
+  min-width: 34px;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+  box-shadow: 2px 2px 0 var(--ink);
+  color: var(--ink);
+  font-size: .55rem;
+  font-weight: 950;
+  text-decoration: none;
+  pointer-events: auto;
+  transition: background-color .16s ease, color .16s ease, transform .16s ease;
+}
+
+.node:hover,.node:focus-visible,.node[aria-current="location"] { z-index: 3; background: var(--signal-yellow); color: var(--ink); transform: scale(1.13) rotate(-5deg); }
+.node:focus-visible { outline: 3px solid var(--electric-blue); outline-offset: 4px; }
+.node[aria-current="location"]::after { position: absolute; inset: -6px; border: 1px dashed var(--signal-red); border-radius: 50%; content: ""; }
+.number { position: relative; z-index: 1; }
+
+.label {
+  position: absolute;
+  right: 28px;
+  padding: .4rem .55rem;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  box-shadow: 2px 2px 0 var(--ink);
+  color: var(--ink);
+  font-size: .59rem;
+  font-weight: 900;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(5px);
+  transition: opacity .15s ease, transform .15s ease;
+  white-space: nowrap;
+}
+
+.node:hover .label,.node:focus-visible .label,.node[aria-current="location"] .label { opacity: 1; transform: translateX(0); }
+.top { top: 58%; left: 0; }
+.about { top: 10%; left: 12%; }
+.projects { top: 0; left: 52%; }
+.experience { top: 27%; right: 0; }
+.skills { bottom: 9%; left: 10%; }
+.contact { bottom: 0; left: 46%; }
+
+@media(max-width:700px) {
+  .webMap { top: 5.3rem; right: .35rem; width: 124px; height: 124px; }
+  .node { min-width: 27px; min-height: 27px; font-size: .45rem; }
+  .hub { width: 30px; height: 30px; font-size: .9rem; }
+  .label { right: 21px; padding: .28rem .35rem; font-size: .48rem; }
+  .top { top: 57%; left: -2%; }
+  .about { top: 11%; left: 12%; }
+  .projects { left: 51%; }
+  .experience { top: 27%; }
+  .skills { bottom: 8%; left: 9%; }
+  .contact { left: 45%; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .node,.label { transition: none; }
+}

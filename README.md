@@ -26,5 +26,5 @@ The explicit project exclusion is **Memory Archive**. It is not documented or in
 
 ## Important source limitation
 
-The referenced conversation preview and retrievable thread history contain the approved visual direction and tagline, but no downloadable character-sheet file and no verified portfolio biography, project list, IEEE details, skills list, contact details, or resume data. Those areas remain marked pending.
+The supplied CV provides verified profile, experience, project, IEEE, skills, education, and contact details. The owner also supplied the character sheet used by the application at `public/images/mohammed-amr-character-sheet.png`. Project screenshots and public demo links remain pending.
 

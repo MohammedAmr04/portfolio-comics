@@ -2,7 +2,7 @@
 
 ## Status
 
-Pending content; presentation direction proposed.
+Initial factual copy, role, location, proof points, and character sheet are populated from the supplied CV and owner-provided asset.
 
 ## Purpose
 
@@ -17,5 +17,5 @@ Explain the person behind the character and connect curiosity to the owner's act
 
 ## Pending
 
-Approved biography, role/title, location wording, personal story, and portrait or character usage.
+Longer personal stories and final wording review. The current About copy is a concise CV-based summary.
 

@@ -39,5 +39,5 @@ Recruiters and collaborators are an explicit usability audience. The design may 
 
 ## Pending
 
-Biography, project inventory, experience chronology, IEEE details, skills, contact details, resume facts, and final content voice.
+Further personal stories, project screenshots and public demo URLs, and final content voice. The supplied CV provides the initial profile, project, experience, IEEE, skills, contact, and resume facts used in the first build.
 

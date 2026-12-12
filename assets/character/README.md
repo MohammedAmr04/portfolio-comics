@@ -2,7 +2,7 @@
 
 ## Status
 
-No approved character-sheet asset was accessible in the referenced conversation export or the shared workspace at packaging time.
+The owner-provided character sheet is available in the application at `public/images/mohammed-amr-character-sheet.png`.
 
-No path is claimed and no substitute image is included. Add the owner-approved asset here only after it is supplied and its filename is verified.
+The original portrait reference is available at `public/images/mohammed-amr-portrait.jpeg`. The portfolio uses the portrait in the Hero and the full sheet in About.
 

@@ -2,7 +2,7 @@
 
 ## Status
 
-Details intentionally deferred.
+Two project summaries are available from the supplied CV. Additional case-study details are still deferred.
 
 ## Purpose
 
@@ -14,5 +14,5 @@ Project cards can use the multiverse metaphor, but each card must prioritize tit
 
 ## Pending
 
-Project names, descriptions, roles, dates, outcomes, links, media, ordering, and which projects are public.
+Detailed screenshots, public demo links, preferred ordering, and additional projects. The CV verifies the POS System and Tolido platform summaries used in the first build.
 
